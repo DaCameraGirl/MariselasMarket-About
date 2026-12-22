@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="470" viewBox="0 0 1600 470" role="img" aria-labelledby="title desc">
+  <title id="title">Marisela’s Market by DaCameraGirl Software Studios</title>
+  <desc id="desc">A warm dark green brand banner with botanical market imagery and the Marisela’s Market promise.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#102f26"/><stop offset=".62" stop-color="#1a493a"/><stop offset="1" stop-color="#275440"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#d4a77a" stop-opacity=".24"/><stop offset="1" stop-color="#d4a77a" stop-opacity="0"/></radialGradient>
+    <clipPath id="rounded"><rect width="1600" height="470" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="1600" height="470" fill="url(#background)"/>
+    <circle cx="1330" cy="222" r="370" fill="url(#glow)"/>
+    <path d="M0 399c280-62 445-10 665 70M1040-30c170 200 365 240 570 205" fill="none" stroke="#d9b98b" stroke-opacity=".12" stroke-width="2"/>
+    <g transform="translate(92 75)">
+      <circle cx="37" cy="37" r="37" fill="#e7efe3"/>
+      <path d="M37 55V31m0 12c-15-2-18-13-17-19 15 0 22 8 17 19Zm1-7c0-13 9-21 23-19-2 13-10 20-23 19Z" fill="#205440" stroke="#205440" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="96" y="17" fill="#eacb9c" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3.2">DACAMERAGIRL SOFTWARE STUDIOS PRESENTS</text>
+      <text x="0" y="160" fill="#fffaf0" font-family="Georgia,serif" font-size="92" font-weight="700" letter-spacing="-5">Marisela’s</text>
+      <text x="0" y="261" fill="#f0b99e" font-family="Georgia,serif" font-size="108" font-weight="700" letter-spacing="-6">Market</text>
+      <path d="M0 288h665" stroke="#e9c69a" stroke-opacity=".48" stroke-width="2"/>
+      <text x="0" y="328" fill="#f7f5eb" font-family="Arial,sans-serif" font-size="23" letter-spacing=".4">Feeding your family with love. Saving with intelligence.</text>
+    </g>
+    <g transform="translate(1030 64)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M88 244c18 94 67 136 186 136 119 0 168-42 186-136Z" fill="#d9b891" stroke="#f5ddbd" stroke-width="5"/>
+      <path d="M111 267h326M129 309h287M170 350h209" stroke="#8c6349" stroke-opacity=".62" stroke-width="7"/>
+      <path d="M120 244c33-93 102-146 184-151 77-4 139 49 166 151" stroke="#f4d8b2" stroke-width="12"/>
+      <circle cx="232" cy="219" r="65" fill="#c9674d" stroke="#eaa17b" stroke-width="6"/>
+      <circle cx="353" cy="204" r="72" fill="#d5a83f" stroke="#f4ce68" stroke-width="6"/>
+      <circle cx="305" cy="160" r="64" fill="#b65342" stroke="#e18b72" stroke-width="6"/>
+      <path d="M278 92c-42-61-23-109 22-131 8 49 3 82-22 131Zm12-8c40-55 84-62 119-42-31 39-72 54-119 42Z" fill="#83a66b" stroke="#a5c589" stroke-width="4"/>
+      <path d="M214 159c-38-50-37-96-9-132 30 40 37 84 9 132Zm143-17c36-55 84-70 127-55-29 51-71 70-127 55Z" fill="#6f9861" stroke="#9abb83" stroke-width="4"/>
+      <path d="M301 119v-41" stroke="#b5d095" stroke-width="8"/>
+      <path d="M206 206c-30-33-66-43-108-35m244-18c28-34 65-46 105-40" stroke="#f5d6ac" stroke-opacity=".45" stroke-width="7"/>
+    </g>
+  </g>
+</svg>
